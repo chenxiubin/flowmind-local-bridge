@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FlowMind Local Bridge</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #111113;
+      color: #f4f4f5;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 720px;
+      margin: 56px auto;
+      padding: 0 24px 64px;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 18px; margin-top: 28px; }
+    p, li { color: #d4d4d8; }
+    a { color: #60a5fa; text-decoration: none; }
+    .meta { color: #a1a1aa; font-size: 14px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">FlowMind Local Bridge · Effective Date: December 31, 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>
+      FlowMind Local Bridge is a personal, single-user local design utility. It connects exclusively to the authenticated owner's own Pinterest account via the official Pinterest API (v5) to display their boards and saved pins as visual references inside their local Chrome extension and Adobe Photoshop workspace.
+    </p>
+
+    <h2>2. Data We Access</h2>
+    <p>With the user's explicit OAuth authorization, the tool may request read-only access to:</p>
+    <ul>
+      <li>Basic account profile metadata (<code>user_accounts:read</code>)</li>
+      <li>The authenticated user's own boards (<code>boards:read</code>)</li>
+      <li>Saved pins within those boards (<code>pins:read</code>)</li>
+      <li>OAuth access and refresh tokens required to maintain the authorized session</li>
+    </ul>
+
+    <h2>3. How Data Is Used and Stored</h2>
+    <ul>
+      <li>All OAuth tokens and fetched reference data are stored strictly locally on the user's own computer (<code>127.0.0.1</code>) and in the user's local browser storage.</li>
+      <li>FlowMind Local Bridge does <strong>not</strong> operate any external tracking server, does <strong>not</strong> collect analytics, and does <strong>not</strong> sell, rent, share, or redistribute user data or Pinterest content to any third party.</li>
+      <li>Pinterest content is displayed solely for the owner's private visual reference workflow with original source attribution preserved.</li>
+    </ul>
+
+    <h2>4. Data Retention and Deletion</h2>
+    <p>
+      Users may revoke API access at any time from their Pinterest account settings under Apps / Security. Users may also delete all locally stored OAuth tokens, cached images, and board metadata immediately by removing the local configuration files and clearing the Chrome extension's local storage.
+    </p>
+
+    <h2>5. Third-Party Services</h2>
+    <p>
+      Authentication and data retrieval are performed directly with Pinterest using the official Pinterest API v5. Your use of Pinterest is governed by Pinterest's own Terms of Service and Privacy Policy.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For questions about this policy or the FlowMind Local Bridge repository, please open an issue on the project's public GitHub repository:
+      <a href="https://github.com/chenxiubin/flowmind-local-bridge">github.com/chenxiubin/flowmind-local-bridge</a>.
+    </p>
+
+    <p style="margin-top: 32px;"><a href="./index.html">&larr; Back to FlowMind Local Bridge</a></p>
+  </main>
+</body>
+</html>
